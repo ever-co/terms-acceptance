@@ -1,5 +1,5 @@
 /**
- * Clerk adapter — Cloc.
+ * Clerk adapter.
  *
  * Clerk owns the user, and Clerk's metadata is *not* an audit log: it is
  * last-write-wins, editable from the dashboard, editable from the browser in the

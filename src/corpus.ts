@@ -1,7 +1,7 @@
 /**
  * Reading a legal corpus index.
  *
- * The corpus (`@ever-co/legal`, `@cloc-co/legal`, `@ever-digital/legal`, …) emits a
+ * The corpus (`@ever-co/legal`, `@ever-digital/legal`, …) emits a
  * `dist/index.json` with one record per document × product × locale, each already
  * carrying a `sha256` of its source text. That digest is what an acceptance pins
  * itself to, which is what makes an acceptance reproducible years later: re-run the
