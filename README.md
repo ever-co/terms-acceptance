@@ -289,7 +289,7 @@ Note the `userId` reference has **no** `onDelete: 'cascade'`: deleting a user sh
 destroy the proof that they once agreed to something. If a jurisdiction requires erasure, do it
 deliberately.
 
-### Clerk — Cloc
+### Clerk
 
 Clerk's metadata is not an audit log: last-write-wins, editable from the dashboard, editable from
 the browser in the case of `unsafeMetadata`, unversioned, and not queryable the way an auditor
@@ -316,7 +316,7 @@ const svix = new Webhook(process.env.CLERK_WEBHOOK_SECRET!);
 
 const handle = createClerkWebhookHandler({
   service: terms,
-  required: () => selectRequiredDocuments(corpus, { product: 'cloc' }),
+  required: () => selectRequiredDocuments(corpus, { product: 'demo' }),
   verify: (body, headers) => svix.verify(body, headers) as ClerkWebhookEvent,
   ipSalt: process.env.TERMS_IP_SALT,
 });
